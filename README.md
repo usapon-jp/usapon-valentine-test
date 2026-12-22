@@ -2,4 +2,4 @@
 
 確認用の書き出しです。直接なおさず、もとの usapon-machi の valentine-2027/integration から作り直します（valentine/tools/build-test-site.mjs）。
 
-もと: 70e2a30
+もと: 6396794
