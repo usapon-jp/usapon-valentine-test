@@ -1,0 +1,44 @@
+{
+  "id": "/usapon-valentine-test/",
+  "name": "うさぽん村のバレンタイン（テスト版）",
+  "short_name": "うさぽん村",
+  "description": "ピヨちゃんと あそぶ、うさぽん村のバレンタイン",
+  "start_url": "../",
+  "scope": "../",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "./app.webmanifest",
+      "id": "https://usapon-jp.github.io/usapon-valentine-test/"
+    }
+  ],
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#e2557c",
+  "theme_color": "#5a2438",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
